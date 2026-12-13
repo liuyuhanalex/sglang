@@ -1,0 +1,19 @@
+python/sglang/srt/environ.py
+  s_8edddf6b4c61a7::t_83282f95bb8489 1440-1441
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "2d9c755f4059ee90e3f5f58ffbbe5b53a3f48998",
+  "prompts": {},
+  "sessions": {
+    "s_8edddf6b4c61a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ee6-0f83-7b62-9951-7ed85b3257c1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuyuhanalex <yuhanliu26@126.com>"
+    }
+  }
+}
