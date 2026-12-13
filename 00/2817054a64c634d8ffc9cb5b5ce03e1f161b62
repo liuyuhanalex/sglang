@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/attention/npu_dcp/a2a_combine.py
+  s_8edddf6b4c61a7::t_22c0a209a1b87f 345-347,500-502,533
+python/sglang/kernels/ops/attention/npu_dcp/sfa_exchange.py
+  s_8edddf6b4c61a7::t_d5f6820d4b46ec 253-255,257-259,528-530
+python/sglang/srt/hardware_backend/npu/attention/dsa_dcp.py
+  s_8edddf6b4c61a7::t_7560c8880e850e 42
+test/registered/kernels/ops/attention/test_npu_dcp_a2a.py
+  s_8edddf6b4c61a7::t_42a305cba9a3b3 60-62,100-102,238-240,245-247,251-260,266-268,284-286,302-304,308-310,314-317,341-343,363-365,369-374
+test/registered/unit/npu/attention/test_npu_dcp.py
+  s_8edddf6b4c61a7::t_906e74b0415ab7 636,651-653,672-674
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "002817054a64c634d8ffc9cb5b5ce03e1f161b62",
+  "prompts": {},
+  "sessions": {
+    "s_8edddf6b4c61a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ee6-0f83-7b62-9951-7ed85b3257c1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuyuhanalex <yuhanliu26@126.com>"
+    }
+  }
+}
