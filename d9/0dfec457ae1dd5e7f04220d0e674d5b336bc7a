@@ -1,0 +1,19 @@
+test/registered/unit/npu/test_npu_dcp_helpers.py
+  s_8edddf6b4c61a7::t_515247159e020f 9,72-74,81-83,95-98,100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "d90dfec457ae1dd5e7f04220d0e674d5b336bc7a",
+  "prompts": {},
+  "sessions": {
+    "s_8edddf6b4c61a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ee6-0f83-7b62-9951-7ed85b3257c1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuyuhanalex <yuhanliu26@126.com>"
+    }
+  }
+}
